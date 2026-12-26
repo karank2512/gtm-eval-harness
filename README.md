@@ -17,7 +17,7 @@ There are two grading modes. They are kept separate on purpose.
 | unparseable answers | counted separately | failures inside every denominator |
 | planned in advance | no | preregistration, checked before any model call |
 | entry points | `run_eval.py`, `scripts/report.py` | `run_world_eval.py`, `scripts/grade_world.py`, `scripts/world_report.py` |
-| status in this repo | real measured run (`REPORT.md`) | harness built and tested; registered real run not yet executed |
+| status in this repo | real measured run (`REPORT.md`) | real measured run (`REPORT-v2.md`) |
 
 ## What it measures
 
@@ -318,7 +318,8 @@ Read the Limits section of the report before reusing any number: 120 leads
 with 3 repeats are 360 rows but only 120 independent cases, the labels are
 hand-designed, and the dataset is synthetic.
 
-**No v2 real result exists yet.** Two mock artifacts are tracked to show
+`REPORT-v2.md` is the registered **v2 world-state** real run. Two mock
+artifacts are also tracked to show
 report formats and to keep the freshness check honest; both are labeled
 MOCK and neither is a model result:
 
